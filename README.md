@@ -219,7 +219,7 @@ Includes retail database with:
 
 ## 🏆 Built for SnowLeopard Hackathon
 
-**December 12, 2024 - Bloomberg SF**
+**December 12, 2025 - Bloomberg SF**
 
 Demonstrating how SnowLeopard eliminates the complexity of RAG pipelines while delivering better accuracy!
 
